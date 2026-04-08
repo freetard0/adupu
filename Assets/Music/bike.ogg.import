@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/bike.ogg-bedc42fb495686f8768a8769dc7605e8.oggstr"
+
+[deps]
+
+source_file="res://Assets/Music/bike.ogg"
+dest_files=[ "res://.import/bike.ogg-bedc42fb495686f8768a8769dc7605e8.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0
